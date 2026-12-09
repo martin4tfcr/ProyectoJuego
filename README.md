@@ -1,29 +1,28 @@
 # ProyectoJuego: Batalla Naval 5x5
 
 ## Integrantes del Equipo
-* Matías Zúñiga[cite: 5]
-* Mateo Coronado[cite: 5]
-* Martín Torres[cite: 5]
+* Matías Zúñiga
+* Mateo Coronado
+* Martín Torres
 
 ---
 
 ## Descripción del Proyecto
-Juego interactivo de **Batalla Naval** desarrollado en Python utilizando la librería gráfica `Tkinter` para el tablero de $5\times5$ celdas[cite: 5]. El proyecto cuenta con arquitectura modular y soporte para modalidades de juego local y comunicaciones en red mediante sockets TCP[cite: 5, 7].
-
+Juego interactivo de **Batalla Naval** desarrollado en Python utilizando la librería gráfica `Tkinter` para el tablero de $5\times5$ celdas[cite: 5]. El proyecto cuenta con arquitectura modular y soporte para modalidades de juego local y comunicaciones en red mediante sockets TCP.
 ---
 
 ## Estructura del Repositorio
-* `juego.py`: Punto de entrada principal y gestión de la interfaz gráfica local[cite: 1, 6].
-* `game_logic.py`: Lógica central del juego, tableros, validaciones y reglas de impacto[cite: 1, 6].
-* `server.py`: Gestión del socket servidor y escucha en puerto TCP[cite: 1, 6].
-* `client.py`: Conexión del cliente hacia la IP del servidor[cite: 1, 6].
-* `LICENSE`: Archivo de licenciamiento Open Source (MIT)[cite: 1, 7].
-* `README.md`: Documentación oficial, bitácora y créditos del proyecto[cite: 1].
+* `juego.py`: Punto de entrada principal y gestión de la interfaz gráfica local.
+* `game_logic.py`: Lógica central del juego, tableros, validaciones y reglas de impacto.
+* `server.py`: Gestión del socket servidor y escucha en puerto TCP.
+* `client.py`: Conexión del cliente hacia la IP del servidor.
+* `LICENSE`: Archivo de licenciamiento Open Source (MIT).
+* `README.md`: Documentación oficial, bitácora y créditos del proyecto.
 
 ---
 
 ## Declaración de Autoría y Licenciamiento
-Este proyecto se distribuye bajo los términos de la **Licencia MIT** (consulte el archivo `LICENSE` para más detalles)[cite: 1, 7].
+Este proyecto se distribuye bajo los términos de la **Licencia MIT** (consulte el archivo `LICENSE` para más detalles).
 
 * **Créditos y Recursos de Terceros:** 
   * Se utilizaron conceptos de programación en red basados en la librería estándar de sockets de Python (`socket`).
